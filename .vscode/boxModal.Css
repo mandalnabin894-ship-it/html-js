@@ -1,0 +1,38 @@
+.boxModal {
+    /* solution */
+    box-sizing: border-box;
+    height:100px;
+    width:100px;
+    border:9px solid red;
+    margin: 10px;
+    padding:10px;
+}
+.boxModal1 {
+    /* solution */
+    box-sizing: border-box;
+    height:50px;
+    width:50px;
+    border:9px solid red;
+    margin: 10px;
+    padding:10px;
+}
+
+.learningFlex {
+   /* display: inline;*/
+   /* display: block;*/
+    display: flex;
+    flex-wrap : wrap;
+    /* flex-direction: row; */ /*default*/
+    /* flex-direction: column; */
+    /* flex-direction: row-reverse; */
+    /* flex-direction: column-reverse; */
+}
+
+.learningFlexclasswork {
+    display: flex;
+    gap: 10px;
+    flex-direction: row-reverse;
+}
+
+
+

@@ -1,0 +1,29 @@
+.class {
+    border-width:1px;
+    border-style:solid;
+    border-color:red;
+}
+.class1 {
+    border-width:10px;
+}
+.class2{
+    border-width:10px;
+    border-style:dotted;
+    border-color:red;
+}
+.class3{
+    border-width:10px;
+    border-style:groove;
+    border-color:black;
+}
+
+.BoxModel{
+    /* border-width:1px;
+    border-style:solid;
+    border-color:red; */
+    border:1px solid red;
+    margin:50px;
+    padding:10px;
+    height:100px;
+    width:100px;
+}

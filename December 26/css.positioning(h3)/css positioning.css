@@ -1,0 +1,65 @@
+div.static{
+    position: static;
+    top:100px;
+    left:100px;
+
+
+}
+div{
+    border: solid;
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+}
+
+.parent {
+    position: relative;
+    height: 400px;
+    width:  400px;
+
+}
+
+.absolute {
+    position: relative;
+    top: 0;
+}
+.fixed {
+    position: fixed;
+    left: 100px;
+    right: 50dvw;
+    bottom: 50vh;
+
+}
+
+div.relative{
+    position: relative;
+    /* left: 30px; */
+    /* top:0; */
+    background-color: red;
+    bottom: 189px;
+}
+.center1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.center2{
+    display: grid;
+    justify-content: center;
+    align-items: center;
+}
+.center3{
+    display: grid;
+    place-items: center;
+}
+.center4{
+    display: grid;
+    place-items: center;
+}
+.container{
+    height: 200px;
+    width: 200px;
+    overflow-y: auto;
+    border: solid;
+    background-color: aqua;
+}

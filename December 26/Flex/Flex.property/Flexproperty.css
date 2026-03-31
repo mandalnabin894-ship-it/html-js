@@ -1,0 +1,25 @@
+.box{
+    height:100px;
+    width:100px;
+    border:solid;
+}
+.flex-container{
+    display: flex;
+    gap: 10px;
+    height: 400px;
+    border: solid;
+    flex-wrap: wrap;
+   /* align-items: center; */
+   /* align-items: flex-start; */
+    /* align-items: flex-end; */
+   /* align-items: baseline;*/
+   /* align-items: stretch; */
+   /* align-content: center; */
+   /* align-content: start; */
+   /* align-content: flex-start; */
+   /* align-content: flex-end; */
+   align-content: space-around;
+   /* align-content: space-between; */
+   /* align-content: space-evenly; */
+
+}
